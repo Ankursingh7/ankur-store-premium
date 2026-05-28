@@ -1,0 +1,6 @@
+{
+  "name": "Ankur Store",
+  "description": "Ankur Store is a premium, high-fidelity Full Stack Product Management SaaS Web Application with rich analytics, glassmorphic UI, real-time products CRUD table, and modern animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

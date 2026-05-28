@@ -1,0 +1,11 @@
+[
+  {
+    "id": "act-1779968478114",
+    "userId": "usr-1779968478108",
+    "userName": "Ankur Singh",
+    "userAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
+    "action": "Created a brand new account and verified identity profiles.",
+    "timestamp": "2026-05-28T11:41:18.114Z",
+    "type": "auth"
+  }
+]
